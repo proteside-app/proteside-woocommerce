@@ -1,0 +1,55 @@
+.proteside-wrap { max-width: 820px; }
+.proteside-title { display: flex; align-items: center; gap: .55rem; }
+.proteside-brand { width: 34px; height: auto; display: block; }
+.proteside-logo { font-weight: 700; }
+.proteside-subtitle { color: #646970; font-size: .7em; font-weight: 400; }
+
+.proteside-card {
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-radius: 8px;
+	padding: 16px 20px;
+	margin: 16px 0;
+	box-shadow: 0 1px 1px rgba( 0, 0, 0, .03 );
+}
+.proteside-card h2 { margin-top: 0; }
+
+.proteside-status-card {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	gap: 16px;
+	flex-wrap: wrap;
+}
+.proteside-status-main { display: flex; flex-direction: column; gap: 4px; }
+.proteside-status-meta { margin: 0; color: #646970; }
+.proteside-status-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+
+.proteside-pill {
+	display: inline-block;
+	padding: 4px 12px;
+	border-radius: 999px;
+	font-weight: 600;
+	font-size: 13px;
+	line-height: 1.6;
+	color: #fff;
+	background: #8c8f94;
+}
+.proteside-pill.is-active { background: #00a884; }
+.proteside-pill.is-grace,
+.proteside-pill.is-warning { background: #dba617; color: #1d2327; }
+.proteside-pill.is-inactive { background: #d63638; }
+.proteside-pill.is-unknown { background: #8c8f94; }
+
+.proteside-check { margin: .35rem 0; }
+.proteside-cta { display: flex; align-items: center; gap: 10px; }
+.proteside-advanced summary { cursor: pointer; font-weight: 600; margin: .5rem 0; }
+
+.proteside-diag-list { margin: 0; padding-left: 0; list-style: none; }
+.proteside-diag-list li { padding: 4px 0; border-bottom: 1px solid #f0f0f1; }
+.proteside-diag-list li:last-child { border-bottom: 0; }
+
+.proteside-tagline { margin: -4px 0 12px; max-width: 720px; }
+.proteside-status-heading { font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: #646970; }
+.proteside-diag-list li strong { color: #1d2327; }
+.proteside-diag-value { word-break: break-word; }

@@ -1,0 +1,437 @@
+# Portuguese (Brazil) translation for Proteside for WooCommerce.
+# Copyright (C) 2026 Proteside
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Proteside for WooCommerce 1.1.2\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/proteside-for-woocommerce\n"
+"POT-Creation-Date: 2026-10-10T04:41:30+00:00\n"
+"PO-Revision-Date: 2026-10-16 00:50+0000\n"
+"Last-Translator: Proteside <team@proteside.com>\n"
+"Language-Team: Portuguese (Brazil)\n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generator: tools/make-pot.py + translation table\n"
+"X-Domain: proteside-for-woocommerce\n"
+
+#. Plugin Name of the plugin
+#: proteside-for-woocommerce.php
+msgid "Proteside for WooCommerce"
+msgstr "Proteside for WooCommerce"
+
+#. Plugin URI of the plugin
+#: proteside-for-woocommerce.php
+msgid "https://docs.proteside.com/en/docs/integration/platforms"
+msgstr "https://docs.proteside.com/pt-BR/docs/integration/platforms"
+
+#. Description of the plugin
+#: proteside-for-woocommerce.php
+#: includes/class-proteside-settings.php:616
+msgid "Helps you meet PCI DSS 4.0 requirements 6.4.3 and 11.6.1 by loading the Proteside client-side protection on your payment pages."
+msgstr "Ajuda você a atender aos requisitos 6.4.3 e 11.6.1 do PCI DSS 4.0 carregando a proteção client-side do Proteside nas suas páginas de pagamento."
+
+#. Author of the plugin
+#: proteside-for-woocommerce.php
+#: includes/class-proteside-settings.php:102
+#: includes/class-proteside-settings.php:110
+msgid "Proteside"
+msgstr "Proteside"
+
+#. Author URI of the plugin
+#: proteside-for-woocommerce.php
+msgid "https://proteside.com"
+msgstr "https://proteside.com"
+
+#: includes/class-proteside-api-client.php:85
+#: includes/class-proteside-api-client.php:174
+#: includes/class-proteside-settings.php:431
+msgid "The SDK key format is invalid. Expected pk_live_ or pk_test_ followed by 32 hex characters."
+msgstr "O formato da chave do SDK é inválido. Esperado pk_live_ ou pk_test_ seguido de 32 caracteres hexadecimais."
+
+#: includes/class-proteside-api-client.php:134
+msgid "The SDK key is invalid or the store was not found."
+msgstr "A chave do SDK é inválida ou a loja não foi encontrada."
+
+#. translators: %d: HTTP status code.
+#: includes/class-proteside-api-client.php:141
+#, php-format
+msgid "Proteside API returned an unexpected status (%d). Keeping the last known state."
+msgstr "A API do Proteside retornou um status inesperado (%d). Mantendo o último estado conhecido."
+
+#. translators: %d: HTTP status code.
+#: includes/class-proteside-api-client.php:193
+#, php-format
+msgid "Proteside config endpoint returned an unexpected status (%d). Keeping the last known rules."
+msgstr "O endpoint de configuração do Proteside retornou um status inesperado (%d). Mantendo as últimas regras conhecidas."
+
+#: includes/class-proteside-cron.php:94
+msgid "Every 6 hours (Proteside)"
+msgstr "A cada 6 horas (Proteside)"
+
+#: includes/class-proteside-settings.php:101
+#: includes/class-proteside-settings.php:109
+msgid "Proteside checkout protection"
+msgstr "Proteção de checkout Proteside"
+
+#: includes/class-proteside-settings.php:135
+msgid "Settings"
+msgstr "Configurações"
+
+#: includes/class-proteside-settings.php:168
+msgid "Checking…"
+msgstr "Verificando…"
+
+#: includes/class-proteside-settings.php:169
+msgid "Could not reach Proteside. Please try again."
+msgstr "Não foi possível contatar o Proteside. Tente novamente."
+
+#: includes/class-proteside-settings.php:273
+#: includes/class-proteside-settings.php:318
+#: includes/class-proteside-settings.php:600
+msgid "You do not have permission to do this."
+msgstr "Você não tem permissão para fazer isso."
+
+#: includes/class-proteside-settings.php:323
+msgid "No SDK key saved yet."
+msgstr "Nenhuma chave do SDK salva ainda."
+
+#: includes/class-proteside-settings.php:343
+msgid "Active"
+msgstr "Ativo"
+
+#: includes/class-proteside-settings.php:347
+msgid "Grace period"
+msgstr "Período de carência"
+
+#: includes/class-proteside-settings.php:351
+msgid "Suspended"
+msgstr "Suspenso"
+
+#: includes/class-proteside-settings.php:355
+msgid "Inactive"
+msgstr "Inativo"
+
+#: includes/class-proteside-settings.php:359
+msgid "Invalid key"
+msgstr "Chave inválida"
+
+#: includes/class-proteside-settings.php:363
+msgid "Connection error"
+msgstr "Erro de conexão"
+
+#: includes/class-proteside-settings.php:367
+msgid "Not verified yet"
+msgstr "Ainda não verificado"
+
+#. translators: %s: subscription plan name.
+#: includes/class-proteside-settings.php:387
+#, php-format
+msgid "Plan: %s"
+msgstr "Plano: %s"
+
+#. translators: %s: human-readable time difference.
+#: includes/class-proteside-settings.php:391
+#, php-format
+msgid "Checked %s ago"
+msgstr "Verificado há %s"
+
+#: includes/class-proteside-settings.php:429
+msgid "Settings saved."
+msgstr "Configurações salvas."
+
+#: includes/class-proteside-settings.php:430
+msgid "Settings saved and status refreshed."
+msgstr "Configurações salvas e status atualizado."
+
+#: includes/class-proteside-settings.php:453
+#: includes/class-proteside-settings.php:664
+msgid "Entire store"
+msgstr "Loja inteira"
+
+#: includes/class-proteside-settings.php:454
+#: includes/class-proteside-settings.php:661
+msgid "Shop and product pages"
+msgstr "Loja e páginas de produto"
+
+#: includes/class-proteside-settings.php:455
+#: includes/class-proteside-settings.php:660
+msgid "Cart"
+msgstr "Carrinho"
+
+#: includes/class-proteside-settings.php:456
+#: includes/class-proteside-settings.php:657
+msgid "Checkout (all steps)"
+msgstr "Checkout (todas as etapas)"
+
+#: includes/class-proteside-settings.php:457
+#: includes/class-proteside-settings.php:658
+msgid "Order payment page"
+msgstr "Página de pagamento do pedido"
+
+#: includes/class-proteside-settings.php:458
+#: includes/class-proteside-settings.php:659
+msgid "Order confirmation (thank you)"
+msgstr "Confirmação do pedido (obrigado)"
+
+#: includes/class-proteside-settings.php:459
+#: includes/class-proteside-settings.php:662
+msgid "My account"
+msgstr "Minha conta"
+
+#: includes/class-proteside-settings.php:460
+#: includes/class-proteside-settings.php:663
+msgid "Login page"
+msgstr "Página de login"
+
+#: includes/class-proteside-settings.php:469
+msgid "Custom URL patterns"
+msgstr "Padrões de URL personalizados"
+
+#: includes/class-proteside-settings.php:474
+msgid "active — the protection loads on the selected pages."
+msgstr "ativa — a proteção carrega nas páginas selecionadas."
+
+#: includes/class-proteside-settings.php:476
+msgid "(Proteside is unreachable; the last known status is kept for up to 48 hours.)"
+msgstr "(O Proteside está inacessível; o último status conhecido é mantido por até 48 horas.)"
+
+#: includes/class-proteside-settings.php:479
+msgid "inactive — the protection does NOT load."
+msgstr "inativa — a proteção NÃO carrega."
+
+#: includes/class-proteside-settings.php:484
+msgid "from the dashboard"
+msgstr "do dashboard"
+
+#: includes/class-proteside-settings.php:485
+msgid "manual override"
+msgstr "definido manualmente"
+
+#: includes/class-proteside-settings.php:490
+msgid "disabled in the options."
+msgstr "desativado nas opções."
+
+#. translators: 1: number of blocking rules, 2: number of GTM containers.
+#: includes/class-proteside-settings.php:493
+#, php-format
+msgid "%1$d rules / %2$d containers"
+msgstr "%1$d regras / %2$d containers"
+
+#. translators: %s: human-readable time difference.
+#: includes/class-proteside-settings.php:496
+#, php-format
+msgid "Refreshed %s ago"
+msgstr "Atualizado há %s"
+
+#. translators: %s: human-readable time difference.
+#: includes/class-proteside-settings.php:498
+msgid "not fetched yet."
+msgstr "ainda não obtido."
+
+#: includes/class-proteside-settings.php:506
+msgid "Protection decision"
+msgstr "Decisão da proteção"
+
+#: includes/class-proteside-settings.php:507
+msgid "Target pages"
+msgstr "Páginas alvo"
+
+#: includes/class-proteside-settings.php:507
+msgid "none selected yet."
+msgstr "nenhuma selecionada ainda."
+
+#: includes/class-proteside-settings.php:508
+msgid "Bundled bootstrapper version"
+msgstr "Versão do bootstrapper embutido"
+
+#: includes/class-proteside-settings.php:509
+msgid "Inline rules / GTM containers"
+msgstr "Regras inline / containers GTM"
+
+#: includes/class-proteside-settings.php:510
+msgid "Release channel in use"
+msgstr "Canal de release em uso"
+
+#: includes/class-proteside-settings.php:512
+msgid "Injection mode"
+msgstr "Modo de injeção"
+
+#: includes/class-proteside-settings.php:514
+msgid "strict first position (output buffering, right after <head>)."
+msgstr "primeira posição estrita (output buffering, logo após <head>)."
+
+#: includes/class-proteside-settings.php:515
+msgid "wp_head priority 1 + async enqueue (default)."
+msgstr "wp_head prioridade 1 + enqueue async (padrão)."
+
+#: includes/class-proteside-settings.php:517
+msgid "CSP hash of the inline script"
+msgstr "Hash CSP do script inline"
+
+#: includes/class-proteside-settings.php:518
+msgid "Verify"
+msgstr "Verificar"
+
+#: includes/class-proteside-settings.php:518
+msgid "Open your checkout and run Proteside.getStatus() in the browser console. installationOrderValid must be true."
+msgstr "Abra o seu checkout e rode Proteside.getStatus() no console do navegador. installationOrderValid precisa ser true."
+
+#: includes/class-proteside-settings.php:522
+msgid "Last API message"
+msgstr "Última mensagem da API"
+
+#: includes/class-proteside-settings.php:557
+msgid "Proteside for WooCommerce works best with WooCommerce active, so it can target checkout, order payment and order confirmation pages precisely."
+msgstr "O Proteside para WooCommerce funciona melhor com o WooCommerce ativo, para detectar com precisão as páginas de checkout, pagamento do pedido e confirmação do pedido."
+
+#: includes/class-proteside-settings.php:568
+msgid "Your Proteside subscription is in its grace period. Update your billing to keep the protection active."
+msgstr "Sua assinatura Proteside está no período de carência. Regularize a cobrança para manter a proteção ativa."
+
+#: includes/class-proteside-settings.php:569
+#: includes/class-proteside-settings.php:628
+msgid "Open Proteside dashboard"
+msgstr "Abrir dashboard Proteside"
+
+#: includes/class-proteside-settings.php:572
+msgid "Your Proteside SDK key is invalid, so the protection is not being loaded."
+msgstr "Sua chave do SDK Proteside é inválida, então a proteção não está sendo carregada."
+
+#. translators: %s: error detail from the HTTP layer.
+#: includes/class-proteside-settings.php:579
+#, php-format
+msgid "Proteside could not be reached (%s). The last known status is kept for up to 48 hours."
+msgstr "Não foi possível contatar o Proteside (%s). O último status conhecido é mantido por até 48 horas."
+
+#. translators: %s: error detail from the HTTP layer.
+#: includes/class-proteside-settings.php:580
+msgid "no detail"
+msgstr "sem detalhes"
+
+#. translators: %s: error detail from the HTTP layer.
+#: includes/class-proteside-settings.php:588
+msgid "This key belongs to a store registered under a different domain. Protection still loads, but check the store in your dashboard."
+msgstr "Esta chave pertence a uma loja cadastrada em outro domínio. A proteção continua carregando, mas confira a loja no seu dashboard."
+
+#: includes/class-proteside-settings.php:614
+msgid "for WooCommerce"
+msgstr "para WooCommerce"
+
+#: includes/class-proteside-settings.php:622
+msgid "Connection status"
+msgstr "Status da conexão"
+
+#: includes/class-proteside-settings.php:627
+msgid "Check status"
+msgstr "Verificar status"
+
+#: includes/class-proteside-settings.php:637
+msgid "Activation"
+msgstr "Ativação"
+
+#: includes/class-proteside-settings.php:640
+msgid "Don't have an account yet?"
+msgstr "Ainda não tem conta?"
+
+#: includes/class-proteside-settings.php:641
+msgid "Get Proteside"
+msgstr "Contratar Proteside"
+
+#: includes/class-proteside-settings.php:645
+msgid "SDK key"
+msgstr "Chave do SDK"
+
+#: includes/class-proteside-settings.php:649
+msgid "Paste the public key from your Proteside dashboard (Settings → Pages and Domains). Format: pk_live_ followed by 32 hex characters. It is public by design."
+msgstr "Cole a chave pública do seu dashboard Proteside (Configurações → Páginas e Domínios). Formato: pk_live_ seguido de 32 caracteres hexadecimais. Ela é pública por design."
+
+#: includes/class-proteside-settings.php:654
+msgid "Where to load the protection"
+msgstr "Onde carregar a proteção"
+
+#: includes/class-proteside-settings.php:655
+msgid "Detection uses WooCommerce conditional tags, so it works with translated or custom page slugs and with the classic or block-based checkout."
+msgstr "A detecção usa as conditional tags do WooCommerce, então funciona com slugs traduzidos ou personalizados e com o checkout clássico ou em blocos."
+
+#: includes/class-proteside-settings.php:667
+msgid "Custom URL patterns (one per line, * as wildcard)"
+msgstr "Padrões de URL personalizados (um por linha, * como curinga)"
+
+#: includes/class-proteside-settings.php:670
+msgid "Matched against the request path."
+msgstr "Comparados com o caminho da requisição."
+
+#: includes/class-proteside-settings.php:674
+msgid "Options"
+msgstr "Opções"
+
+#: includes/class-proteside-settings.php:676
+msgid "Release channel"
+msgstr "Canal de release"
+
+#: includes/class-proteside-settings.php:678
+msgid "Follow the dashboard (recommended)"
+msgstr "Seguir o dashboard (recomendado)"
+
+#: includes/class-proteside-settings.php:679
+msgid "stable"
+msgstr "stable"
+
+#: includes/class-proteside-settings.php:680
+msgid "latest"
+msgstr "latest"
+
+#: includes/class-proteside-settings.php:686
+msgid "Embed blocking rules in the page (inline config)"
+msgstr "Embutir regras de bloqueio na página (config inline)"
+
+#: includes/class-proteside-settings.php:688
+msgid "Copies your active rules and allowed GTM containers from the dashboard into the bootstrapper so blocking starts from the first byte. Refreshed on every status check."
+msgstr "Copia as suas regras ativas e os containers GTM permitidos do dashboard para o bootstrapper, para que o bloqueio comece desde o primeiro byte. Atualizado em cada verificação de status."
+
+#: includes/class-proteside-settings.php:691
+msgid "Re-check status every"
+msgstr "Verificar status a cada"
+
+#: includes/class-proteside-settings.php:693
+msgid "6 hours"
+msgstr "6 horas"
+
+#: includes/class-proteside-settings.php:694
+msgid "12 hours"
+msgstr "12 horas"
+
+#: includes/class-proteside-settings.php:695
+msgid "24 hours"
+msgstr "24 horas"
+
+#: includes/class-proteside-settings.php:699
+msgid "Advanced"
+msgstr "Avançado"
+
+#: includes/class-proteside-settings.php:703
+msgid "Strict first position (output buffering)"
+msgstr "Primeira posição estrita (output buffering)"
+
+#: includes/class-proteside-settings.php:705
+msgid "Buffers the page and inserts the Proteside tags right after the opening <head> tag, ahead of anything the theme or other plugins print. Use it when the diagnostics in your dashboard report an installation-order warning."
+msgstr "Faz buffer da página e insere as tags do Proteside logo após a abertura da tag <head>, antes de qualquer coisa que o tema ou outros plugins imprimam. Use quando o diagnóstico no seu dashboard mostrar um aviso de ordem de instalação."
+
+#: includes/class-proteside-settings.php:708
+msgid "Calibration (seconds)"
+msgstr "Calibração (segundos)"
+
+#: includes/class-proteside-settings.php:710
+msgid "Only used when the remote configuration cannot be fetched. Normally the value from the dashboard applies."
+msgstr "Só é usado quando a configuração remota não pode ser carregada. Normalmente vale o valor do dashboard."
+
+#: includes/class-proteside-settings.php:715
+msgid "Save changes"
+msgstr "Salvar alterações"
+
+#: includes/class-proteside-settings.php:719
+msgid "Diagnostics"
+msgstr "Diagnóstico"

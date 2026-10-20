@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 132" role="img" aria-label="Proteside">
+	<defs>
+		<linearGradient id="ps-field" x1="0" y1="0" x2="1" y2="1">
+			<stop offset="0" stop-color="#3B82F6"/>
+			<stop offset="1" stop-color="#1E40AF"/>
+		</linearGradient>
+	</defs>
+	<!-- Outer rim -->
+	<path d="M60 6 L106 20 Q110 21 110 27 L110 64 Q110 100 60 126 Q10 100 10 64 L10 27 Q10 21 14 20 Z" transform="translate(60 66) scale(1.03) translate(-60 -66)" fill="#1B4CC0"/>
+	<!-- White border ring -->
+	<path d="M60 6 L106 20 Q110 21 110 27 L110 64 Q110 100 60 126 Q10 100 10 64 L10 27 Q10 21 14 20 Z" fill="#FFFFFF"/>
+	<!-- Inner field -->
+	<path d="M60 6 L106 20 Q110 21 110 27 L110 64 Q110 100 60 126 Q10 100 10 64 L10 27 Q10 21 14 20 Z" transform="translate(60 66) scale(0.83) translate(-60 -66)" fill="url(#ps-field)"/>
+	<!-- 3D "P": extrusion + white face -->
+	<path d="M46 36 H64 C74 36 82 43 82 50 C82 58 74 64 64 64 H58 V88 H46 Z" transform="translate(3.5 3.5)" fill="#14328A"/>
+	<path d="M46 36 H64 C74 36 82 43 82 50 C82 58 74 64 64 64 H58 V88 H46 Z M58 47 H63 C67 47 69 48.5 69 50.5 C69 53 67 54 63 54 H58 Z" fill="#FFFFFF" fill-rule="evenodd"/>
+</svg>
