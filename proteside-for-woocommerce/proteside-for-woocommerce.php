@@ -3,12 +3,12 @@
  * Plugin Name:          Proteside for WooCommerce
  * Plugin URI:           https://docs.proteside.com/en/docs/integration/platforms
  * Description:          Helps you meet PCI DSS 4.0 requirements 6.4.3 and 11.6.1 by loading the Proteside client-side protection on your payment pages.
- * Version:              1.1.2
+ * Version:              1.1.3
  * Requires at least:    6.7
  * Requires PHP:         7.4
  * Requires Plugins:     woocommerce
  * WC requires at least: 7.1
- * WC tested up to:      11.2
+ * WC tested up to:      11.3
  * Author:               Proteside
  * Author URI:           https://proteside.com
  * License:              GPLv2 or later
@@ -20,7 +20,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'PROTESIDE_VERSION', '1.1.2' );
+define( 'PROTESIDE_VERSION', '1.1.3' );
 define( 'PROTESIDE_FILE', __FILE__ );
 define( 'PROTESIDE_DIR', plugin_dir_path( __FILE__ ) );
 define( 'PROTESIDE_URL', plugin_dir_url( __FILE__ ) );

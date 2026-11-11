@@ -610,7 +610,7 @@ class Proteside_Settings {
 		?>
 		<div class="wrap proteside-wrap">
 			<h1 class="proteside-title">
-				<img class="proteside-brand" src="<?php echo esc_url( PROTESIDE_URL . 'assets/img/proteside-logo.svg' ); ?>" alt="" width="40" height="44" />
+				<img class="proteside-brand" src="<?php echo esc_url( PROTESIDE_URL . 'assets/img/proteside-logo.svg' ); ?>" alt="" width="35" height="44" />
 				<span class="proteside-logo">Proteside</span>
 				<span class="proteside-subtitle"><?php esc_html_e( 'for WooCommerce', 'proteside-for-woocommerce' ); ?></span>
 			</h1>

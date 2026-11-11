@@ -4,7 +4,7 @@ Tags: woocommerce, checkout, security, pci dss, magecart
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.1.2
+Stable tag: 1.1.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -109,6 +109,10 @@ No network call happens on normal page loads — everything is cached locally an
 
 == Changelog ==
 
+= 1.1.3 =
+* Changed: the settings screen shows the official Proteside logo.
+* Tested with WooCommerce 11.3.
+
 = 1.1.2 =
 * Changed: bundled bootstrapper updated to 1.1.3. On Pix pages in block mode, Proteside can now put the legitimate Pix code back before a malicious clipboard write happens.
 * Fixed: an SDK key with a trailing line break is no longer accepted.
@@ -142,6 +146,9 @@ No network call happens on normal page loads — everything is cached locally an
 * Initial release: SDK key activation, real-time status, page targeting via WooCommerce conditional tags, bootstrapper + async shield.js injection, WP-Cron revalidation, HPOS and Cart/Checkout Blocks compatibility.
 
 == Upgrade Notice ==
+
+= 1.1.3 =
+The settings screen now shows the official Proteside logo. No change in behavior.
 
 = 1.1.2 =
 Bootstrapper 1.1.3. If your Content-Security-Policy pins a hash for the inline script, copy the new hash from Diagnostics.

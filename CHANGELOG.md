@@ -3,6 +3,14 @@
 All notable changes to Proteside for WooCommerce. Format based on
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [1.1.3] — 2026-11-11
+
+### Changed
+- `assets/img/proteside-logo.svg` is now the official Proteside logo (shield with the cube "P"); the previous file
+  was a generic shield. The settings header uses it at 35×44 (the logo's 680×847 proportion).
+- `WC tested up to: 11.3` (tested on WordPress 7.1.4 + WooCommerce 11.3.0).
+- WordPress.org listing assets (`wporg-assets/`): icons, banners and screenshot rebuilt with the official logo.
+
 ## [1.1.2] — 2026-10-16
 
 ### Changed
