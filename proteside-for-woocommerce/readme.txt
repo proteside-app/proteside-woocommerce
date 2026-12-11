@@ -2,7 +2,7 @@
 Contributors: proteside
 Tags: woocommerce, checkout, security, pci dss, magecart
 Requires at least: 6.7
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
 Stable tag: 1.1.3
 License: GPLv2 or later
@@ -15,6 +15,10 @@ Helps you meet PCI DSS 4.0 requirements 6.4.3 and 11.6.1 by loading the Protesid
 Proteside for WooCommerce connects your store to your existing [Proteside](https://proteside.com) account and loads the Proteside protection on the pages you select: checkout, order payment page, order confirmation and, optionally, cart, shop, my account, login or custom URLs.
 
 Proteside is a client-side security service that monitors your checkout in the shopper's browser for e-skimming / Magecart attacks, payment tampering (Pix, card, crypto), malicious script injection, form hijacking and overlay fraud. It is designed to support the payment page script controls in PCI DSS 4.0 requirements 6.4.3 and 11.6.1.
+
+How the Pix QR code scam on an online store works (video in Portuguese):
+
+https://www.youtube.com/watch?v=nsJxGjpvqLo
 
 This plugin does not by itself make your store PCI DSS compliant: compliance covers your whole environment and is assessed by your acquirer or QSA.
 

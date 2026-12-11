@@ -8,7 +8,7 @@ WordPress/WooCommerce plugin that loads the **Proteside** client-side checkout p
 (PCI DSS 4.0 requirements 6.4.3 and 11.6.1) on your payment pages using your public SDK key.
 
 - Plugin version: **1.1.3** · bundled bootstrapper: **1.1.3**
-- Requires WordPress 6.7+, PHP 7.4+, WooCommerce 7.1+ (tested up to WP 7.1 / WC 11.3)
+- Requires WordPress 6.7+, PHP 7.4+, WooCommerce 7.1+ (tested up to WP 7.2 / WC 11.3)
 - License: GPLv2 or later
 
 ## What it does
