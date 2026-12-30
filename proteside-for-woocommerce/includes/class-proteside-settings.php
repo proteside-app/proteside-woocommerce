@@ -371,6 +371,23 @@ class Proteside_Settings {
 	}
 
 	/**
+	 * Plan name as the merchant sees it in the Proteside dashboard. The status endpoint returns
+	 * the internal id (`essential`, `business_100k`), which is not the commercial name.
+	 *
+	 * @param string $id Plan id.
+	 * @return string
+	 */
+	public static function plan_label( $id ) {
+		if ( 'essential' === $id ) {
+			return 'Store';
+		}
+		if ( preg_match( '/^business_(\d+)k$/D', $id, $m ) ) {
+			return 'Business ' . $m[1] . 'K';
+		}
+		return ucfirst( str_replace( '_', ' ', $id ) );
+	}
+
+	/**
 	 * Map a state to display data.
 	 *
 	 * @param array $state License state.
@@ -384,7 +401,7 @@ class Proteside_Settings {
 		$meta = array();
 		if ( ! empty( $state['plan'] ) ) {
 			/* translators: %s: subscription plan name. */
-			$meta[] = sprintf( __( 'Plan: %s', 'proteside-for-woocommerce' ), ucfirst( (string) $state['plan'] ) );
+			$meta[] = sprintf( __( 'Plan: %s', 'proteside-for-woocommerce' ), self::plan_label( (string) $state['plan'] ) );
 		}
 		if ( ! empty( $state['checked_at'] ) ) {
 			/* translators: %s: human-readable time difference. */

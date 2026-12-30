@@ -3,6 +3,13 @@
 All notable changes to Proteside for WooCommerce. Format based on
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [1.1.4] — 2026-12-30
+
+### Changed
+- Connection status shows the commercial plan name (Store, Business 100K) instead of the internal id.
+- `WC tested up to: 11.4` (tested on WordPress 7.2 + WooCommerce 11.4.2). `Tested up to: 7.2`.
+- WordPress.org description: video on the Pix QR code scam (in Portuguese).
+
 ## [1.1.3] — 2026-11-11
 
 ### Changed

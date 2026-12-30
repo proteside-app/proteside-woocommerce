@@ -4,7 +4,7 @@ Tags: woocommerce, checkout, security, pci dss, magecart
 Requires at least: 6.7
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.1.3
+Stable tag: 1.1.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -113,6 +113,10 @@ No network call happens on normal page loads — everything is cached locally an
 
 == Changelog ==
 
+= 1.1.4 =
+* Changed: the connection status shows the plan with its commercial name (Store, Business 100K).
+* Tested with WordPress 7.2 and WooCommerce 11.4.
+
 = 1.1.3 =
 * Changed: the settings screen shows the official Proteside logo.
 * Tested with WooCommerce 11.3.
@@ -150,6 +154,9 @@ No network call happens on normal page loads — everything is cached locally an
 * Initial release: SDK key activation, real-time status, page targeting via WooCommerce conditional tags, bootstrapper + async shield.js injection, WP-Cron revalidation, HPOS and Cart/Checkout Blocks compatibility.
 
 == Upgrade Notice ==
+
+= 1.1.4 =
+Tested with WooCommerce 11.4. The connection status shows the commercial plan name. No change in the protection.
 
 = 1.1.3 =
 The settings screen now shows the official Proteside logo. No change in behavior.

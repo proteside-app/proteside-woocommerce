@@ -7,8 +7,8 @@
 WordPress/WooCommerce plugin that loads the **Proteside** client-side checkout protection
 (PCI DSS 4.0 requirements 6.4.3 and 11.6.1) on your payment pages using your public SDK key.
 
-- Plugin version: **1.1.3** · bundled bootstrapper: **1.1.3**
-- Requires WordPress 6.7+, PHP 7.4+, WooCommerce 7.1+ (tested up to WP 7.2 / WC 11.3)
+- Plugin version: **1.1.4** · bundled bootstrapper: **1.1.3**
+- Requires WordPress 6.7+, PHP 7.4+, WooCommerce 7.1+ (tested up to WP 7.2 / WC 11.4)
 - License: GPLv2 or later
 
 ## What it does
@@ -151,7 +151,7 @@ As the store owner you are responsible for informing visitors as required by GDP
 ```bash
 # run from the package root (the installable plugin lives in proteside-for-woocommerce/)
 php -l proteside-for-woocommerce/includes/*.php proteside-for-woocommerce/proteside-for-woocommerce.php proteside-for-woocommerce/uninstall.php
-php tests/snippet-test.php && php tests/license-test.php && php tests/injector-test.php
+php tests/snippet-test.php && php tests/license-test.php && php tests/injector-test.php && php tests/settings-test.php
 python3 tools/make-pot.py                    # regenerate translations/*.pot
 msgfmt --check -o /dev/null translations/proteside-for-woocommerce-pt_BR.po   # validate a translation
 node --check proteside-for-woocommerce/assets/js/admin.js
